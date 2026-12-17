@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-17",
+ "kind": "Daily read (automated)",
+ "generated_utc": "2026-12-17T02:47+00:00",
+ "optical": {
+  "newest_clear": "2026-12-16T18:50+00:00",
+  "scene": "S2C_11UPS_20261216_0_L2A",
+  "clear": 1.0,
+  "clear_scl": 1.0,
+  "cloud_mask": "scl+cloudmask-1",
+  "snow_cover": 0.244,
+  "ndvi_mean": 0.146,
+  "sun_elevation": 15.073563177077403,
+  "compared_with": "2026-12-08T18:50+00:00",
+  "gap_days": 7,
+  "snow_cover_before": 0.175,
+  "blocks_compared": 1155,
+  "blocks_changed": 17,
+  "clusters": [
+   {
+    "id": "O1",
+    "r": 20.0,
+    "c": 11.5,
+    "blocks": 4,
+    "area_ha": 4,
+    "lat": 51.0221,
+    "lon": -114.12193,
+    "from_lair": "1.2 km S",
+    "near": "Bessborough Drive SW"
+   },
+   {
+    "id": "O2",
+    "r": 14.333333333333334,
+    "c": 1.3333333333333333,
+    "blocks": 3,
+    "area_ha": 3,
+    "lat": 51.02755,
+    "lon": -114.13609,
+    "from_lair": "0.8 km SW",
+    "near": "33 Street SW"
+   },
+   {
+    "id": "O3",
+    "r": 18.0,
+    "c": 6.5,
+    "blocks": 2,
+    "area_ha": 2,
+    "lat": 51.02407,
+    "lon": -114.12894,
+    "from_lair": "0.9 km S",
+    "near": "Sarcee Road SW"
+   },
+   {
+    "id": "O4",
+    "r": 0.0,
+    "c": 12.0,
+    "blocks": 1,
+    "area_ha": 1,
+    "lat": 51.04005,
+    "lon": -114.1201,
+    "from_lair": "1.0 km NE",
+    "near": "14 Avenue SW"
+   },
+   {
+    "id": "O5",
+    "r": 5.0,
+    "c": 52.0,
+    "blocks": 1,
+    "area_ha": 1,
+    "lat": 51.03414,
+    "lon": -114.06341,
+    "from_lair": "4.5 km E",
+    "near": "22 Avenue SW"
+   }
+  ]
+ },
+ "radar": {
+  "newest": "2026-12-16T01:29+00:00",
+  "compared_with": "2026-12-04T01:29+00:00",
+  "orbit": 20,
+  "blocks_compared": 1155,
+  "blocks_changed": 1,
+  "brighter": 1,
+  "darker": 0,
+  "clusters": [
+   {
+    "id": "R1",
+    "r": 1.0,
+    "c": 26.0,
+    "blocks": 1,
+    "db": 3.4,
+    "lat": 51.03866,
+    "lon": -114.10021,
+    "from_lair": "2.1 km E",
+    "near": "Scarboro Avenue SW"
+   }
+  ]
+ },
+ "weather": {
+  "days": [
+   {
+    "date": "2026-12-09",
+    "tmax": 7.8,
+    "tmin": 2.1,
+    "precip": 0.0,
+    "snow_cm": 0.0,
+    "gust": 78.1
+   },
+   {
+    "date": "2026-12-10",
+    "tmax": 9.7,
+    "tmin": 2.8,
+    "precip": 0.0,
+    "snow_cm": 0.0,
+    "gust": 81.0
+   },
+   {
+    "date": "2026-12-11",
+    "tmax": 4.5,
+    "tmin": -5.1,
+    "precip": 3.1,
+    "snow_cm": 2.17,
+    "gust": 76.3
+   },
+   {
+    "date": "2026-12-12",
+    "tmax": -2.2,
+    "tmin": -9.3,
+    "precip": 0.0,
+    "snow_cm": 0.0,
+    "gust": 44.3
+   },
+   {
+    "date": "2026-12-13",
+    "tmax": 1.7,
+    "tmin": -9.2,
+    "precip": 0.0,
+    "snow_cm": 0.0,
+    "gust": 81.7
+   },
+   {
+    "date": "2026-12-14",
+    "tmax": 9.3,
+    "tmin": -5.5,
+    "precip": 0.0,
+    "snow_cm": 0.0,
+    "gust": 72.0
+   },
+   {
+    "date": "2026-12-15",
+    "tmax": 7.5,
+    "tmin": -4.8,
+    "precip": 0.3,
+    "snow_cm": 0.21,
+    "gust": 57.6
+   },
+   {
+    "date": "2026-12-16",
+    "tmax": -0.5,
+    "tmin": -7.2,
+    "precip": 0.0,
+    "snow_cm": 0.0,
+    "gust": 22.0
+   }
+  ],
+  "snow_depth_m": 0.0
+ },
+ "night_lights": null,
+ "thermal_24h": 0,
+ "headline": "Localised change flagged \u2014 see blocks.",
+ "bullets": [
+  "Optical: 17 of 1155 100 m blocks changed between 2026-12-08 and 2026-12-16; largest patch 4 ha, 1.2 km S of the Lair near Bessborough Drive SW.",
+  "Optical patches: O1 1.2 km S (Bessborough Drive SW), 4 ha; O2 0.8 km SW (33 Street SW), 3 ha; O3 0.9 km S (Sarcee Road SW), 2 ha; O4 1.0 km NE (14 Avenue SW), 1 ha; O5 4.5 km E (22 Avenue SW), 1 ha.",
+  "Radar: 1 block changed by more than 3 dB (1 brighter, 0 darker) between 2026-12-04 and 2026-12-16; strongest patch 2.1 km E of the Lair near Scarboro Avenue SW (+3.4 dB). Brighter usually means new hard structure, scaffolding, vehicles or wet ground; darker means something removed or smoother/drier surface.",
+  "Radar patches: R1 2.1 km E (Scarboro Avenue SW), +3.4 dB.",
+  "Weather, last 7 days: -9 to 10 \u00b0C, 3.4 mm precipitation incl. 2.4 cm snow; max gust 82 km/h.",
+  "Thermal: 0 satellite fire detections in the box in the last 24 h."
+ ],
+ "plate": "change.jpg"
+}
